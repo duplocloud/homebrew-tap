@@ -5,13 +5,13 @@
 class DuploJit < Formula
   desc "Command-line tools for JIT Duplo, AWS and Kubernetes access"
   homepage "https://github.com/duplocloud/duplo-jit"
-  version "0.5.12"
+  version "0.5.13"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/duplocloud/duplo-jit/releases/download/v0.5.12/duplo-jit_0.5.12_darwin_amd64.zip"
-      sha256 "41077f3d97eafde22bdb7a43fadc3b2de7afefc10cd836ec84cd936dae064af6"
+      url "https://github.com/duplocloud/duplo-jit/releases/download/v0.5.13/duplo-jit_0.5.13_darwin_amd64.zip"
+      sha256 "a97d8bbca9d8a0cb7b15b11209ccbafdc77afb0501fc4bcf10dfda8e5422a3c1"
 
       define_method(:install) do
         bin.install "duplo-aws-credential-process"
@@ -19,8 +19,8 @@ class DuploJit < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/duplocloud/duplo-jit/releases/download/v0.5.12/duplo-jit_0.5.12_darwin_arm64.zip"
-      sha256 "8c7c0c31282f69fc8a5d64cd2799671fc07f64b4a00d8bb5cf98e4410fd28e18"
+      url "https://github.com/duplocloud/duplo-jit/releases/download/v0.5.13/duplo-jit_0.5.13_darwin_arm64.zip"
+      sha256 "a4f610924693ba00e44196f8b89470461c92cafa1f052f1f8389998bcbdd4ac9"
 
       define_method(:install) do
         bin.install "duplo-aws-credential-process"
@@ -31,24 +31,24 @@ class DuploJit < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/duplocloud/duplo-jit/releases/download/v0.5.12/duplo-jit_0.5.12_linux_amd64.zip"
-      sha256 "37762436210f5d091ad102e8b475e2deeffc570337b77fb1c10c960b4a946002"
+      url "https://github.com/duplocloud/duplo-jit/releases/download/v0.5.13/duplo-jit_0.5.13_linux_amd64.zip"
+      sha256 "dc0bd1362b313b5a833185e7f3ec1d3f76f46aa1dc307040b5f037feea235539"
       define_method(:install) do
         bin.install "duplo-aws-credential-process"
         bin.install "duplo-jit"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/duplocloud/duplo-jit/releases/download/v0.5.12/duplo-jit_0.5.12_linux_arm.zip"
-      sha256 "57345cc8355b84f62d89d0d2dc8c1bb2ae336612b1e5b752db339cc589b2fdbf"
+      url "https://github.com/duplocloud/duplo-jit/releases/download/v0.5.13/duplo-jit_0.5.13_linux_arm.zip"
+      sha256 "a89e04460d2a8b8ac066d7f13f0eaec2ee9f68225272f05405527b530003017a"
       define_method(:install) do
         bin.install "duplo-aws-credential-process"
         bin.install "duplo-jit"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/duplocloud/duplo-jit/releases/download/v0.5.12/duplo-jit_0.5.12_linux_arm64.zip"
-      sha256 "43f5546441a53550a44a7f6f6aa55a872108649a8386a76d54969e7e637e107f"
+      url "https://github.com/duplocloud/duplo-jit/releases/download/v0.5.13/duplo-jit_0.5.13_linux_arm64.zip"
+      sha256 "84a41db4db3bcd3081d41b8f9bc7d442b39eebca210fca3c6c73f061eb531a14"
       define_method(:install) do
         bin.install "duplo-aws-credential-process"
         bin.install "duplo-jit"
